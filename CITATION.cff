@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this skill in published work, please cite it using this metadata."
+title: "Nonslop Sidebar"
+abstract: "An evidence-informed Codex skill for designing and auditing usable, adaptive navigation sidebars."
+type: software
+authors:
+  - family-names: "cybars69"
+version: 1.0.0
+date-released: 2026-09-24
+repository-code: "https://github.com/cybars69/nonslop-sidebar"
+url: "https://github.com/cybars69/nonslop-sidebar"
+license: MIT
+keywords:
+  - "user experience"
+  - "sidebar navigation"
+  - "information architecture"
+  - "accessibility"
+  - "Codex skill"

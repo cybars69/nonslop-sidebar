@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nonslop Sidebar"
+  short_description: "Design usable, adaptive navigation sidebars"
+  default_prompt: "Use $nonslop-sidebar to design or audit this product's sidebar navigation."
+
+policy:
+  allow_implicit_invocation: true
